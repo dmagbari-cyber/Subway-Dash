@@ -28,3 +28,7 @@ window/size/viewport_height=720
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/swallowtail/plugin.cfg")
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
