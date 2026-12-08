@@ -1,0 +1,8 @@
+Third-party model credits and licenses:
+
+- sam_runner.glb — “Run - Sam 3D Person, Animated” by Innerscene, adapted from MakeHuman CC0 assets; CC0; https://www.innerscene.com/tools/library/3d-parts/run-sam-3d-person-animated-fa008c06
+- train.glb — “Train” by Poly by Google; CC BY 3.0; https://poly.pizza/m/7UGWg1k6Pwp
+- hurdle.glb — “Hurdle” by Poly by Google; CC BY 3.0; https://poly.pizza/m/4OWZApdHl1c
+- slide_gate.glb — “Gate - Game Asset” by Don Carson; CC BY 3.0; https://poly.pizza/m/cvwwVBFnXuB
+
+The models are scaled/positioned in-game. License terms are retained with their source pages.
